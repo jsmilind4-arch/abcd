@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>To My Wifeyy👑💖</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap');
+
+:root {
+  --primary: #ff4d88;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(-45deg, #ff9ec7, #ffd6e8, #ffafbd, #ffc3a0);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  color: #fff;
+  text-align: center;
+  overflow-x: hidden; /* Sirf vertical scroll chalega */
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* HAR SECTION FULL SCREEN HOGA */
+section {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.glass-content {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(15px);
+  border-radius: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  padding: 40px 20px;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+h1 {
+  font-family: 'Dancing Script', cursive;
+  font-size: 2.5rem;
+  color: #fff;
+  text-shadow: 2px 2px 10px rgba(255, 77, 136, 0.3);
+}
+
+p { font-size: 1.1rem; line-height: 1.6; }
+
+.gif { width: 200px; border-radius: 20px; border: 5px solid #fff; }
+
+textarea {
+  width: 100%; height: 100px; border-radius: 15px; padding: 15px;
+  border: none; background: rgba(255,255,255,0.3); color: #fff;
+  font-family: inherit; outline: none; resize: none;
+}
+
+textarea::placeholder { color: #eee; }
+
+.btn-main {
+  background: #fff; color: var(--primary);
+  padding: 12px 35px; border-radius: 50px;
+  font-weight: 600; border: none; cursor: pointer;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Floating Elements */
+.trail { position: fixed; pointer-events: none; z-index: 9999; animation: trailAnim 0.8s forwards; font-size: 1.2rem;}
+@keyframes trailAnim { to { opacity: 0; transform: translateY(-40px) scale(1.2); } }
+
+.scroll-indicator {
+  position: absolute;
+  bottom: 20px;
+  font-size: 0.8rem;
+  opacity: 0.8;
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+  40% {transform: translateY(-10px);}
+  60% {transform: translateY(-5px);}
+}
+</style>
+</head>
+<body>
+
+<section>
+  <div class="glass-content">
+    <h1>Happy Birthday, My Wifeyyy! 👑</h1>
+    <p>Tu majhya ayushyatli saglyat sundar ani khup precious goshta aahe. ✨</p>
+    <p>Tujhya ekya smile mule majha purna divas sudharun jato! ❤️</p>
+    <div class="scroll-indicator">Scroll down baby... 👇</div>
+  </div>
+</section>
+
+<section>
+  <div class="glass-content">
+    <h1>My Everything ❤️</h1>
+    <p>"Tu sobat aslis ki mala jagatlya konatyach goshti chi bheeti naste." 🥺💖</p>
+    <p>Majhya saglya thaklelya divsanchi ekach therapy aahe — <b>TU</b>.</p>
+  </div>
+</section>
+
+<section>
+  <div class="glass-content">
+    <img class="gif" src="https://media.giphy.com/media/nyGFcsP0kAobm/giphy.gif">
+    <p>He fakt ek digital kiss aahe... 😘<br>Real wala udya sathi reserved aahe! 🔥</p>
+  </div>
+</section>
+
+<section>
+  <div class="glass-content">
+    <h1>🎬 Cinema Time?</h1>
+    <p>Aaj tr bs trailer hota...<br><b>Udya cha Movie sati ready raha bala!</b> 🍿✨</p>
+    <p style="font-size: 0.9rem; font-style: italic;">Gift is loading... 🎁</p>
+  </div>
+</section>
+
+<section>
+  <div class="glass-content">
+    <h1>Bol na kahi tari... ✍️</h1>
+    <p>Tula ha trailer kasa vatla? Bayko, kaisa laga surprise?</p>
+    <textarea id="feedbackText" placeholder="Yahan likho jo dil mein hai..."></textarea>
+    <button class="btn-main" onclick="sendToWhatsApp()">Send Love 💖</button>
+  </div>
+</section>
+
+<section>
+  <div class="glass-content">
+    <h1>Good Night, Sweetheart 🌙</h1>
+    <p>Aajcha divas special hota, pan tujhya sobatche saglech divas majhyasathi special astat. ❤️</p>
+    <p style="font-size: 1.3rem; font-weight: 600;">Happy Birthday Once Again! 🎂</p>
+    <p>Ata shant zhop, udya tuza divas aahe! 😘✨</p>
+  </div>
+</section>
+
+<script>
+function sendToWhatsApp() {
+  const text = document.getElementById('feedbackText').value;
+  const phone = "917038869213";
+  if (!text.trim()) { alert("Kahi tari type kar na bala! ❤️"); return; }
+  window.open(https://wa.me/${phone}?text=${encodeURIComponent("Feedback: " + text)}, '_blank');
+}
+
+// Heart trail on touch/mouse
+function createHeart(x, y) {
+  const trail = document.createElement('div');
+  trail.className = 'trail';
+  const hearts = ['❤️', '✨', '💖', '🌸'];
+  trail.innerHTML = hearts[Math.floor(Math.random() * hearts.length)];
+  trail.style.left = x + 'px';
+  trail.style.top = y + 'px';
+  trail.style.position = 'fixed';
+  document.body.appendChild(trail);
+  setTimeout(() => trail.remove(), 800);
+}
+
+document.addEventListener('mousemove', (e) => createHeart(e.clientX, e.clientY));
+document.addEventListener('touchstart', (e) => createHeart(e.touches[0].clientX, e.touches[0].clientY));
+
+// Background falling hearts
+setInterval(() => {
+  const heart = document.createElement('div');
+  heart.innerHTML = '❤️';
+  heart.style.position = 'fixed';
+  heart.style.left = Math.random() * 100 + 'vw';
+  heart.style.bottom = '-10%';
+  heart.style.opacity = '0.3';
+  heart.style.zIndex = '-1';
+  heart.style.fontSize = (Math.random() * 20 + 10) + 'px';
+  heart.style.transition = 'transform 7s linear';
+  document.body.appendChild(heart);
+  setTimeout(() => { heart.style.transform = 'translateY(-115vh)'; }, 50);
+  setTimeout(() => heart.remove(), 8000);
+}, 500);
+</script>
+
+</body>
+</html>
+</html>
